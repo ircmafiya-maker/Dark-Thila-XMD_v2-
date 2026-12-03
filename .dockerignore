@@ -1,0 +1,10 @@
+node_modules
+**/node_modules
+.git
+**/dist
+artifacts/api-server/sessions
+artifacts/api-server/bin
+*.log
+.env
+.env.*
+!.env.example
