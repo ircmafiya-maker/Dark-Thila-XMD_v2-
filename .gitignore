@@ -1,0 +1,27 @@
+# dependencies / build output
+node_modules
+dist
+tmp
+out-tsc
+*.tsbuildinfo
+
+# secrets & local env
+.env
+.env.*
+!.env.example
+
+# runtime data — WhatsApp auth, users, JWT secret (never commit)
+artifacts/api-server/sessions/
+sessions/
+
+# downloaded at build time (scripts/install-ytdlp.mjs)
+artifacts/api-server/bin/
+artifacts/api-server/*-player-script.js
+
+# editors / OS
+.idea
+.vscode/*
+!.vscode/settings.json
+.DS_Store
+Thumbs.db
+*.log
